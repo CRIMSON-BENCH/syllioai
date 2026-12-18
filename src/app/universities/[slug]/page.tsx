@@ -10,6 +10,13 @@ import {
   getUniversitiesByState,
   type University,
 } from "@/lib/universities";
+import {
+  getUniversityFacts,
+  factSummary,
+  termSystemNote,
+  studyLoadTips,
+  TYPICAL_FIRST_YEAR,
+} from "@/lib/university-facts";
 import MonetizationStrip from "@/components/MonetizationStrip";
 
 // ─── Static params ─────────────────────────────────────────────────────────────
@@ -35,6 +42,9 @@ export async function generateMetadata({
   return {
     title,
     description,
+    // Every school page carries real, differentiated substance (IPEDS facts + Syllio
+    // guidance), so all are indexed — per-school SEO is the point.
+    robots: { index: true, follow: true },
     openGraph: {
       title,
       description,
@@ -78,6 +88,10 @@ export default async function UniversityPage({
   if (!university) notFound();
 
   const relatedUniversities = getRelatedUniversities(university);
+  const facts = getUniversityFacts(slug);
+  const term = facts.termSystem ? termSystemNote(facts.termSystem) : null;
+  const factLine = factSummary(university.name, facts);
+  const tips = facts.termSystem ? studyLoadTips(facts.termSystem) : studyLoadTips("semester");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -85,7 +99,7 @@ export default async function UniversityPage({
     name: "Syllio",
     url: "https://www.syllioai.com",
     applicationCategory: "EducationalApplication",
-    description: `AI-powered syllabus scanner and student OS for ${university.name} students in ${university.city}, ${university.state}.`,
+    description: `AI-powered syllabus scanner and student OS for ${university.name} students in ${university.city}, ${university.state}.${term ? ` Tuned for ${university.name}'s ${term.label}.` : ""}`,
     offers: [
       { "@type": "Offer", price: "0", priceCurrency: "USD", name: "Free" },
       { "@type": "Offer", price: "4.99", priceCurrency: "USD", name: "AI Pro Student" },
@@ -99,10 +113,58 @@ export default async function UniversityPage({
     ],
   };
 
+  const termFaq = term
+    ? [
+        {
+          "@type": "Question",
+          name: `What academic calendar does ${university.name} use?`,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `${university.name} runs on the ${term.label}: ${term.blurb} Syllio scans each term's syllabus and keeps every deadline on one calendar.`,
+          },
+        },
+      ]
+    : [];
+
+  const programsText = facts.programs && facts.programs.length
+    ? facts.programs.length === 1
+      ? facts.programs[0]
+      : facts.programs.slice(0, -1).join(", ") + " and " + facts.programs[facts.programs.length - 1]
+    : "";
+
+  const factsFaq = [
+    ...(facts.control
+      ? [
+          {
+            "@type": "Question",
+            name: `Is ${university.name} a public or private school?`,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: `${university.name} is a ${facts.control} institution${facts.carnegie ? ` — ${facts.carnegie}` : ""}${facts.students ? `, with ${facts.students}` : ""}. Syllio works the same for every student there, free.`,
+            },
+          },
+        ]
+      : []),
+    ...(programsText
+      ? [
+          {
+            "@type": "Question",
+            name: `What are the most popular majors at ${university.name}?`,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: `By share of degrees awarded, the most popular fields at ${university.name} are ${programsText} (U.S. Department of Education College Scorecard). Syllio scans the syllabus for any of them and tracks every deadline.`,
+            },
+          },
+        ]
+      : []),
+  ];
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
+      ...termFaq,
+      ...factsFaq,
       {
         "@type": "Question",
         name: `Does Syllio work with ${university.name}'s LMS?`,
@@ -238,6 +300,139 @@ export default async function UniversityPage({
         </div>
       </section>
 
+      {/* ── At a glance (real IPEDS + verified facts — the per-page substance) ── */}
+      {facts.rich && (
+        <section className="py-14 px-4 border-b border-slate-100 dark:border-slate-900">
+          <div className="max-w-4xl mx-auto">
+            <p className="text-xs font-semibold uppercase tracking-widest text-teal-brand mb-3">
+              {university.name} at a glance
+            </p>
+            {factLine && (
+              <p className="text-lg leading-relaxed mb-5 max-w-3xl">{factLine}</p>
+            )}
+            {term && (
+              <p className="text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-6 max-w-3xl">
+                It runs on the <strong>{term.label}</strong> — {term.blurb}
+              </p>
+            )}
+            <dl className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+              {facts.founded && (
+                <div className="border border-slate-200 dark:border-slate-800 rounded-xl p-4">
+                  <dt className="text-xs uppercase tracking-wide text-slate-400 mb-1">Founded</dt>
+                  <dd className="font-bold">{facts.founded}</dd>
+                </div>
+              )}
+              {facts.control && (
+                <div className="border border-slate-200 dark:border-slate-800 rounded-xl p-4">
+                  <dt className="text-xs uppercase tracking-wide text-slate-400 mb-1">Type</dt>
+                  <dd className="font-bold capitalize">{facts.control}</dd>
+                </div>
+              )}
+              {facts.students && (
+                <div className="border border-slate-200 dark:border-slate-800 rounded-xl p-4">
+                  <dt className="text-xs uppercase tracking-wide text-slate-400 mb-1">Enrollment</dt>
+                  <dd className="font-bold">{facts.students}</dd>
+                </div>
+              )}
+              {facts.termSystem && (
+                <div className="border border-slate-200 dark:border-slate-800 rounded-xl p-4">
+                  <dt className="text-xs uppercase tracking-wide text-slate-400 mb-1">Calendar</dt>
+                  <dd className="font-bold capitalize">{facts.termSystem}</dd>
+                </div>
+              )}
+              {facts.nickname && (
+                <div className="border border-slate-200 dark:border-slate-800 rounded-xl p-4">
+                  <dt className="text-xs uppercase tracking-wide text-slate-400 mb-1">Teams</dt>
+                  <dd className="font-bold">{facts.nickname}</dd>
+                </div>
+              )}
+            </dl>
+            <div className="flex flex-wrap gap-2 mt-4">
+              {facts.carnegie && (
+                <span className="text-xs font-medium bg-violet-brand/10 text-violet-brand rounded-full px-3 py-1">
+                  {facts.carnegie}
+                </span>
+              )}
+              {facts.hbcu && (
+                <span className="text-xs font-medium bg-teal-brand/15 text-teal-dark rounded-full px-3 py-1">
+                  Historically Black College or University (HBCU)
+                </span>
+              )}
+            </div>
+            <p className="text-xs text-slate-400 mt-5">
+              Enrollment, control, and classification from the U.S. Department of Education IPEDS
+              directory.
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* ── What students track here (real, term-aware student content) ──────── */}
+      <section className="py-16 px-4 bg-slate-50 dark:bg-slate-900/50">
+        <div className="max-w-4xl mx-auto">
+          <p className="text-xs font-semibold uppercase tracking-widest text-violet-brand mb-3">
+            Planning your {university.name} semester
+          </p>
+          <h2 className="text-2xl font-extrabold tracking-tight mb-6 text-balance">
+            What {university.name} students keep on one timeline
+          </h2>
+          {facts.programs && facts.programs.length > 0 && (
+            <div className="mb-8">
+              <h3 className="font-bold mb-3 text-sm uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                Most popular fields of study at {university.name}
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {facts.programs.map((p) => (
+                  <span
+                    key={p}
+                    className="text-sm font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full px-3 py-1.5"
+                  >
+                    {p}
+                  </span>
+                ))}
+              </div>
+              <p className="text-xs text-slate-400 mt-3 leading-relaxed">
+                Most-awarded fields by share of degrees, from the U.S. Department of Education
+                College Scorecard. Whichever you study, Syllio scans the syllabus and tracks every
+                deadline.
+              </p>
+            </div>
+          )}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+              <h3 className="font-bold mb-3 text-sm uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                A typical first-year load
+              </h3>
+              <ul className="space-y-2">
+                {TYPICAL_FIRST_YEAR.map((c) => (
+                  <li key={c} className="flex gap-2 text-sm text-slate-600 dark:text-slate-300">
+                    <span className="text-teal-brand">•</span>
+                    <span>{c}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-xs text-slate-400 mt-3 leading-relaxed">
+                Scan each course&apos;s syllabus and every exam, paper, and reading from all five
+                lands on a single {university.name} calendar — color-coded by class.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-bold mb-3 text-sm uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                {term ? `Study-load tips for the ${term.label}` : "Study-load tips"}
+              </h3>
+              <ul className="space-y-3">
+                {tips.map((t) => (
+                  <li key={t} className="flex gap-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    <span className="text-violet-brand">→</span>
+                    <span>{t}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── How it works ─────────────────────────────────────────────────────── */}
       <section className="bg-slate-900 py-16 px-4">
         <div className="max-w-4xl mx-auto">
@@ -349,6 +544,30 @@ export default async function UniversityPage({
           </h2>
           <dl className="space-y-6">
             {[
+              ...(term
+                ? [
+                    {
+                      q: `What academic calendar does ${university.name} use?`,
+                      a: `${university.name} runs on the ${term.label} — ${term.blurb}`,
+                    },
+                  ]
+                : []),
+              ...(facts.control
+                ? [
+                    {
+                      q: `Is ${university.name} public or private?`,
+                      a: `${university.name} is a ${facts.control} institution${facts.carnegie ? ` — ${facts.carnegie}` : ""}${facts.students ? `, with ${facts.students}` : ""}. Syllio is free for every student, whichever it is.`,
+                    },
+                  ]
+                : []),
+              ...(programsText
+                ? [
+                    {
+                      q: `What are the most popular majors at ${university.name}?`,
+                      a: `By share of degrees awarded, the most popular fields at ${university.name} are ${programsText} (U.S. Dept. of Education College Scorecard). Syllio tracks deadlines for any of them.`,
+                    },
+                  ]
+                : []),
               {
                 q: `Does Syllio work with ${university.name}'s LMS?`,
                 a: `Yes. Syllio syncs with Canvas, Blackboard, and Google Classroom — the platforms used at ${university.name}. On AI Pro Student you pull deadlines straight from your LMS with no scanning needed.`,

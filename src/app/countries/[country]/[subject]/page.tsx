@@ -4,17 +4,13 @@ import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
-import { countries, getCountryBySlug, getAllCountrySlugs } from "@/lib/countries";
-import { subjects, topSubjects, getSubjectBySlug } from "@/lib/subjects";
+import { countries, getCountryBySlug } from "@/lib/countries";
+import { subjects, getSubjectBySlug } from "@/lib/subjects";
 
+// Doorway cross-product (SEO-CONTENT-PLAYBOOK §5): noindexed (noun-swap permutation set, per owner direction) + rendered on demand (keeps the static build small).
+export const dynamicParams = true;
 export function generateStaticParams() {
-  const params: { country: string; subject: string }[] = [];
-  for (const country of countries) {
-    for (const subject of topSubjects) {
-      params.push({ country: country.slug, subject: subject.slug });
-    }
-  }
-  return params;
+  return [];
 }
 
 export async function generateMetadata({
@@ -29,6 +25,7 @@ export async function generateMetadata({
   return {
     title: `Syllio for ${country.name} ${subject.name} Students`,
     description: `Scan your ${country.name} ${subject.name} syllabus with Syllio AI — get every deadline in your calendar automatically. Free for ${country.name} students.`,
+    robots: { index: false, follow: true },
   };
 }
 

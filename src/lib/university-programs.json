@@ -1,0 +1,1286 @@
+{
+"arkansas-state-university": [
+"Liberal arts & humanities",
+"Health professions",
+"Business & marketing",
+"Psychology"
+],
+"auburn-university": [
+"Business & marketing",
+"Engineering",
+"Biology & life sciences",
+"Health professions"
+],
+"ball-state-university": [
+"Business & marketing",
+"Education",
+"Communication & journalism",
+"Psychology"
+],
+"baylor-university": [
+"Business & marketing",
+"Health professions",
+"Biology & life sciences",
+"Communication & journalism"
+],
+"belmont-university": [
+"Visual & performing arts",
+"Business & marketing",
+"Health professions",
+"Communications technology"
+],
+"binghamton-university": [
+"Biology & life sciences",
+"Business & marketing",
+"Social sciences",
+"Psychology"
+],
+"boise-state-university": [
+"Business & marketing",
+"Health professions",
+"Interdisciplinary studies",
+"Engineering"
+],
+"boston-college": [
+"Business & marketing",
+"Social sciences",
+"Biology & life sciences",
+"Psychology"
+],
+"boston-university": [
+"Business & marketing",
+"Social sciences",
+"Communication & journalism",
+"Biology & life sciences"
+],
+"bowdoin-college": [
+"Social sciences",
+"Biology & life sciences",
+"Physical sciences",
+"Computer & information science"
+],
+"brigham-young-university": [
+"Business & marketing",
+"Biology & life sciences",
+"Engineering",
+"Computer & information science"
+],
+"brown-university": [
+"Social sciences",
+"Computer & information science",
+"Biology & life sciences",
+"Mathematics & statistics"
+],
+"butler-university": [
+"Business & marketing",
+"Communication & journalism",
+"Health professions",
+"Biology & life sciences"
+],
+"cal-poly-pomona": [
+"Business & marketing",
+"Engineering",
+"Social sciences",
+"Computer & information science"
+],
+"cal-poly-san-luis-obispo": [
+"Engineering",
+"Business & marketing",
+"Agriculture",
+"Computer & information science"
+],
+"california-state-university-fullerton": [
+"Business & marketing",
+"Psychology",
+"Communication & journalism",
+"Health professions"
+],
+"california-state-university-long-beach": [
+"Business & marketing",
+"Visual & performing arts",
+"Engineering",
+"Psychology"
+],
+"carleton-college": [
+"Computer & information science",
+"Physical sciences",
+"Social sciences",
+"Biology & life sciences"
+],
+"carnegie-mellon-university": [
+"Engineering",
+"Computer & information science",
+"Mathematics & statistics",
+"Business & marketing"
+],
+"case-western-reserve-university": [
+"Engineering",
+"Biology & life sciences",
+"Computer & information science",
+"Health professions"
+],
+"chicago-state-university": [
+"Liberal arts & humanities",
+"Business & marketing",
+"Psychology",
+"Education"
+],
+"city-college-of-new-york": [
+"Psychology",
+"Social sciences",
+"Engineering",
+"Biology & life sciences"
+],
+"clemson-university": [
+"Business & marketing",
+"Engineering",
+"Social sciences",
+"Biology & life sciences"
+],
+"colby-college": [
+"Social sciences",
+"Biology & life sciences",
+"Psychology",
+"Natural resources & conservation"
+],
+"columbia-university": [
+"Social sciences",
+"Computer & information science",
+"Engineering",
+"Biology & life sciences"
+],
+"columbus-state-community-college": [
+"Health professions",
+"Liberal arts & humanities",
+"Engineering technology",
+"Business & marketing"
+],
+"community-college-of-philadelphia": [
+"Health professions",
+"Business & marketing",
+"Computer & information science",
+"Liberal arts & humanities"
+],
+"cornell-university": [
+"Computer & information science",
+"Engineering",
+"Business & marketing",
+"Agriculture"
+],
+"creighton-university": [
+"Health professions",
+"Business & marketing",
+"Biology & life sciences",
+"Psychology"
+],
+"cuyahoga-community-college": [
+"Liberal arts & humanities",
+"Health professions",
+"Business & marketing",
+"Computer & information science"
+],
+"dartmouth-college": [
+"Social sciences",
+"Engineering",
+"Computer & information science",
+"Interdisciplinary studies"
+],
+"davidson-college": [
+"Social sciences",
+"Biology & life sciences",
+"Psychology",
+"Computer & information science"
+],
+"de-anza-college": [
+"Business & marketing",
+"Liberal arts & humanities",
+"Social sciences",
+"Interdisciplinary studies"
+],
+"delaware-state-university": [
+"Business & marketing",
+"Health professions",
+"Biology & life sciences",
+"Liberal arts & humanities"
+],
+"depaul-university": [
+"Business & marketing",
+"Visual & performing arts",
+"Computer & information science",
+"Social sciences"
+],
+"drake-university": [
+"Business & marketing",
+"Communication & journalism",
+"Biology & life sciences",
+"Health professions"
+],
+"drexel-university": [
+"Health professions",
+"Engineering",
+"Business & marketing",
+"Visual & performing arts"
+],
+"duke-university": [
+"Interdisciplinary studies",
+"Engineering",
+"Social sciences",
+"Biology & life sciences"
+],
+"elon-university": [
+"Business & marketing",
+"Communication & journalism",
+"Parks, recreation & fitness",
+"Psychology"
+],
+"fairfield-university": [
+"Business & marketing",
+"Health professions",
+"Communication & journalism",
+"Psychology"
+],
+"florida-atlantic-university": [
+"Business & marketing",
+"Health professions",
+"Interdisciplinary studies",
+"Liberal arts & humanities"
+],
+"florida-international-university": [
+"Business & marketing",
+"Psychology",
+"Computer & information science",
+"Biology & life sciences"
+],
+"florida-state-university": [
+"Business & marketing",
+"Social sciences",
+"Biology & life sciences",
+"Health professions"
+],
+"fordham-university": [
+"Business & marketing",
+"Social sciences",
+"Mathematics & statistics",
+"Communication & journalism"
+],
+"furman-university": [
+"Business & marketing",
+"Social sciences",
+"Biology & life sciences",
+"Physical sciences"
+],
+"george-mason-university": [
+"Business & marketing",
+"Computer & information science",
+"Homeland security & law enforcement",
+"Social sciences"
+],
+"georgia-institute-of-technology": [
+"Engineering",
+"Computer & information science",
+"Business & marketing",
+"Biology & life sciences"
+],
+"georgia-state-university": [
+"Business & marketing",
+"Computer & information science",
+"Interdisciplinary studies",
+"Psychology"
+],
+"gonzaga-university": [
+"Business & marketing",
+"Biology & life sciences",
+"Social sciences",
+"Engineering"
+],
+"hampton-university": [
+"Business & marketing",
+"Psychology",
+"Health professions",
+"Biology & life sciences"
+],
+"harvard-university": [
+"Social sciences",
+"Biology & life sciences",
+"Mathematics & statistics",
+"Computer & information science"
+],
+"haverford-college": [
+"Social sciences",
+"Physical sciences",
+"Biology & life sciences",
+"Computer & information science"
+],
+"hofstra-university": [
+"Business & marketing",
+"Health professions",
+"Communication & journalism",
+"Visual & performing arts"
+],
+"houston-community-college": [
+"Liberal arts & humanities",
+"Business & marketing",
+"Health professions",
+"Biology & life sciences"
+],
+"howard-university": [
+"Business & marketing",
+"Health professions",
+"Communication & journalism",
+"Social sciences"
+],
+"illinois-state-university": [
+"Business & marketing",
+"Education",
+"Health professions",
+"Visual & performing arts"
+],
+"indiana-university-bloomington": [
+"Liberal arts & humanities",
+"Business & marketing",
+"Biology & life sciences",
+"Parks, recreation & fitness"
+],
+"iowa-state-university": [
+"Engineering",
+"Business & marketing",
+"Agriculture",
+"Biology & life sciences"
+],
+"jackson-state-university": [
+"Business & marketing",
+"Education",
+"Interdisciplinary studies",
+"Health professions"
+],
+"johns-hopkins-university": [
+"Biology & life sciences",
+"Engineering",
+"Computer & information science",
+"Social sciences"
+],
+"kansas-state-university": [
+"Business & marketing",
+"Agriculture",
+"Engineering",
+"Education"
+],
+"lehigh-university": [
+"Business & marketing",
+"Engineering",
+"Computer & information science",
+"Biology & life sciences"
+],
+"lone-star-college": [
+"Liberal arts & humanities",
+"Business & marketing",
+"Health professions",
+"Computer & information science"
+],
+"los-angeles-city-college": [
+"Liberal arts & humanities",
+"Business & marketing",
+"Health professions",
+"Interdisciplinary studies"
+],
+"louisiana-state-university": [
+"Business & marketing",
+"Engineering",
+"Education",
+"Biology & life sciences"
+],
+"loyola-university-chicago": [
+"Business & marketing",
+"Biology & life sciences",
+"Health professions",
+"Psychology"
+],
+"loyola-university-new-orleans": [
+"Visual & performing arts",
+"Business & marketing",
+"Psychology",
+"Social sciences"
+],
+"macalester-college": [
+"Social sciences",
+"Biology & life sciences",
+"Interdisciplinary studies",
+"Psychology"
+],
+"marquette-university": [
+"Business & marketing",
+"Biology & life sciences",
+"Health professions",
+"Social sciences"
+],
+"marshall-university": [
+"Health professions",
+"Business & marketing",
+"Liberal arts & humanities",
+"Education"
+],
+"massachusetts-institute-of-technology": [
+"Computer & information science",
+"Engineering",
+"Mathematics & statistics",
+"Interdisciplinary studies"
+],
+"miami-dade-college": [
+"Business & marketing",
+"Liberal arts & humanities",
+"Health professions",
+"Computer & information science"
+],
+"miami-university": [
+"Business & marketing",
+"Biology & life sciences",
+"Parks, recreation & fitness",
+"Communication & journalism"
+],
+"michigan-state-university": [
+"Business & marketing",
+"Biology & life sciences",
+"Communication & journalism",
+"Engineering"
+],
+"middlebury-college": [
+"Social sciences",
+"Biology & life sciences",
+"Natural resources & conservation",
+"Computer & information science"
+],
+"mississippi-state-university": [
+"Business & marketing",
+"Engineering",
+"Interdisciplinary studies",
+"Education"
+],
+"montana-state-university": [
+"Business & marketing",
+"Engineering",
+"Health professions",
+"Biology & life sciences"
+],
+"montclair-state-university": [
+"Business & marketing",
+"Psychology",
+"Visual & performing arts",
+"Communication & journalism"
+],
+"morehead-state-university": [
+"Health professions",
+"Business & marketing",
+"Liberal arts & humanities",
+"Education"
+],
+"morehouse-college": [
+"Business & marketing",
+"Communication & journalism",
+"Social sciences",
+"Biology & life sciences"
+],
+"morgan-state-university": [
+"Business & marketing",
+"Psychology",
+"Liberal arts & humanities",
+"Engineering"
+],
+"new-jersey-institute-of-technology": [
+"Computer & information science",
+"Engineering",
+"Engineering technology",
+"Business & marketing"
+],
+"new-york-university": [
+"Visual & performing arts",
+"Social sciences",
+"Business & marketing",
+"Computer & information science"
+],
+"north-carolina-at-state-university": [
+"Business & marketing",
+"Engineering",
+"Computer & information science",
+"Psychology"
+],
+"north-carolina-state-university": [
+"Engineering",
+"Business & marketing",
+"Biology & life sciences",
+"Agriculture"
+],
+"north-dakota-state-university": [
+"Business & marketing",
+"Health professions",
+"Engineering",
+"Agriculture"
+],
+"northeastern-university": [
+"Business & marketing",
+"Computer & information science",
+"Engineering",
+"Biology & life sciences"
+],
+"northern-arizona-university": [
+"Business & marketing",
+"Health professions",
+"Psychology",
+"Education"
+],
+"northern-virginia-community-college": [
+"Computer & information science",
+"Business & marketing",
+"Liberal arts & humanities",
+"Health professions"
+],
+"northwestern-university": [
+"Social sciences",
+"Communication & journalism",
+"Engineering",
+"Computer & information science"
+],
+"oakland-university": [
+"Health professions",
+"Business & marketing",
+"Engineering",
+"Computer & information science"
+],
+"ohio-state-university": [
+"Business & marketing",
+"Engineering",
+"Health professions",
+"Biology & life sciences"
+],
+"oral-roberts-university": [
+"Business & marketing",
+"Theology Religious Vocation",
+"Health professions",
+"Psychology"
+],
+"oregon-state-university": [
+"Computer & information science",
+"Engineering",
+"Business & marketing",
+"Biology & life sciences"
+],
+"pasadena-city-college": [
+"Liberal arts & humanities",
+"Interdisciplinary studies",
+"Business & marketing",
+"Health professions"
+],
+"penn-state-university": [
+"Business & marketing",
+"Engineering",
+"Computer & information science",
+"Communication & journalism"
+],
+"plymouth-state-university": [
+"Business & marketing",
+"Parks, recreation & fitness",
+"Homeland security & law enforcement",
+"Health professions"
+],
+"portland-state-university": [
+"Business & marketing",
+"Social sciences",
+"Psychology",
+"Health professions"
+],
+"prairie-view-am-university": [
+"Business & marketing",
+"Health professions",
+"Psychology",
+"Parks, recreation & fitness"
+],
+"princeton-university": [
+"Social sciences",
+"Engineering",
+"Computer & information science",
+"Biology & life sciences"
+],
+"providence-college": [
+"Business & marketing",
+"Social sciences",
+"Biology & life sciences",
+"Psychology"
+],
+"purdue-university": [
+"Engineering",
+"Business & marketing",
+"Computer & information science",
+"Engineering technology"
+],
+"reed-college": [
+"Biology & life sciences",
+"Social sciences",
+"English & literature",
+"Psychology"
+],
+"rensselaer-polytechnic-institute": [
+"Engineering",
+"Computer & information science",
+"Biology & life sciences",
+"Architecture"
+],
+"rhode-island-school-of-design": [
+"Visual & performing arts",
+"Interdisciplinary studies",
+"Architecture",
+"Computer & information science"
+],
+"rhodes-college": [
+"Social sciences",
+"Biology & life sciences",
+"Business & marketing",
+"Physical sciences"
+],
+"rice-university": [
+"Biology & life sciences",
+"Engineering",
+"Computer & information science",
+"Social sciences"
+],
+"rollins-college": [
+"Business & marketing",
+"Social sciences",
+"Communication & journalism",
+"Psychology"
+],
+"rutgers-university": [
+"Business & marketing",
+"Computer & information science",
+"Health professions",
+"Engineering"
+],
+"saint-louis-university": [
+"Health professions",
+"Business & marketing",
+"Biology & life sciences",
+"Engineering"
+],
+"san-diego-state-university": [
+"Business & marketing",
+"Psychology",
+"Social sciences",
+"Engineering"
+],
+"san-francisco-state-university": [
+"Business & marketing",
+"Visual & performing arts",
+"Psychology",
+"Biology & life sciences"
+],
+"santa-monica-college": [
+"Liberal arts & humanities",
+"Interdisciplinary studies",
+"Business & marketing",
+"Visual & performing arts"
+],
+"savannah-college-of-art-and-design": [
+"Visual & performing arts",
+"Communications technology",
+"Communication & journalism",
+"Engineering technology"
+],
+"seattle-university": [
+"Health professions",
+"Business & marketing",
+"Biology & life sciences",
+"Computer & information science"
+],
+"seton-hall-university": [
+"Business & marketing",
+"Health professions",
+"Biology & life sciences",
+"Social sciences"
+],
+"south-dakota-state-university": [
+"Health professions",
+"Agriculture",
+"Business & marketing",
+"Engineering"
+],
+"southern-methodist-university": [
+"Business & marketing",
+"Social sciences",
+"Communication & journalism",
+"Visual & performing arts"
+],
+"southern-university-and-am-college": [
+"Health professions",
+"Homeland security & law enforcement",
+"Business & marketing",
+"Psychology"
+],
+"spelman-college": [
+"Business & marketing",
+"Social sciences",
+"Psychology",
+"Biology & life sciences"
+],
+"stanford-university": [
+"Computer & information science",
+"Interdisciplinary studies",
+"Social sciences",
+"Engineering"
+],
+"stony-brook-university": [
+"Health professions",
+"Biology & life sciences",
+"Psychology",
+"Business & marketing"
+],
+"suny-buffalo": [
+"Business & marketing",
+"Engineering",
+"Social sciences",
+"Psychology"
+],
+"swarthmore-college": [
+"Social sciences",
+"Computer & information science",
+"Biology & life sciences",
+"Mathematics & statistics"
+],
+"syracuse-university": [
+"Social sciences",
+"Communication & journalism",
+"Business & marketing",
+"Visual & performing arts"
+],
+"temple-university": [
+"Business & marketing",
+"Health professions",
+"Communication & journalism",
+"Computer & information science"
+],
+"tennessee-state-university": [
+"Business & marketing",
+"Health professions",
+"Psychology",
+"Biology & life sciences"
+],
+"texas-am-university": [
+"Engineering",
+"Business & marketing",
+"Biology & life sciences",
+"Agriculture"
+],
+"texas-christian-university": [
+"Business & marketing",
+"Communication & journalism",
+"Health professions",
+"Social sciences"
+],
+"texas-tech-university": [
+"Business & marketing",
+"Communication & journalism",
+"Engineering",
+"Biology & life sciences"
+],
+"the-citadel": [
+"Business & marketing",
+"Engineering",
+"Military science",
+"Parks, recreation & fitness"
+],
+"towson-university": [
+"Business & marketing",
+"Health professions",
+"Computer & information science",
+"Psychology"
+],
+"truman-state-university": [
+"Business & marketing",
+"Health professions",
+"Biology & life sciences",
+"Parks, recreation & fitness"
+],
+"tufts-university": [
+"Social sciences",
+"Engineering",
+"Interdisciplinary studies",
+"Computer & information science"
+],
+"tulane-university": [
+"Business & marketing",
+"Social sciences",
+"Biology & life sciences",
+"Psychology"
+],
+"tuskegee-university": [
+"Health professions",
+"Agriculture",
+"Business & marketing",
+"Engineering"
+],
+"uc-berkeley": [
+"Computer & information science",
+"Social sciences",
+"Engineering",
+"Biology & life sciences"
+],
+"uc-davis": [
+"Biology & life sciences",
+"Social sciences",
+"Psychology",
+"Engineering"
+],
+"uc-irvine": [
+"Social sciences",
+"Biology & life sciences",
+"Psychology",
+"Business & marketing"
+],
+"uc-san-diego": [
+"Biology & life sciences",
+"Interdisciplinary studies",
+"Engineering",
+"Social sciences"
+],
+"uc-santa-barbara": [
+"Social sciences",
+"Psychology",
+"Mathematics & statistics",
+"Biology & life sciences"
+],
+"ucla": [
+"Social sciences",
+"Biology & life sciences",
+"Psychology",
+"Engineering"
+],
+"university-of-alabama": [
+"Business & marketing",
+"Communication & journalism",
+"Social sciences",
+"Health professions"
+],
+"university-of-alabama-at-birmingham": [
+"Business & marketing",
+"Health professions",
+"Biology & life sciences",
+"Psychology"
+],
+"university-of-alaska-anchorage": [
+"Health professions",
+"Liberal arts & humanities",
+"Business & marketing",
+"Mechanic & repair technologies"
+],
+"university-of-alaska-fairbanks": [
+"Business & marketing",
+"Liberal arts & humanities",
+"Health professions",
+"Homeland security & law enforcement"
+],
+"university-of-arizona": [
+"Business & marketing",
+"Biology & life sciences",
+"Health professions",
+"Psychology"
+],
+"university-of-arkansas": [
+"Business & marketing",
+"Health professions",
+"Engineering",
+"Communication & journalism"
+],
+"university-of-central-florida": [
+"Business & marketing",
+"Health professions",
+"Psychology",
+"Visual & performing arts"
+],
+"university-of-chicago": [
+"Social sciences",
+"Mathematics & statistics",
+"Computer & information science",
+"Biology & life sciences"
+],
+"university-of-cincinnati": [
+"Business & marketing",
+"Health professions",
+"Engineering",
+"Computer & information science"
+],
+"university-of-colorado-boulder": [
+"Business & marketing",
+"Engineering",
+"Biology & life sciences",
+"Communication & journalism"
+],
+"university-of-colorado-denver": [
+"Business & marketing",
+"Biology & life sciences",
+"Health professions",
+"Psychology"
+],
+"university-of-connecticut": [
+"Social sciences",
+"Health professions",
+"Business & marketing",
+"Engineering"
+],
+"university-of-delaware": [
+"Business & marketing",
+"Health professions",
+"Engineering",
+"Social sciences"
+],
+"university-of-denver": [
+"Business & marketing",
+"Social sciences",
+"Psychology",
+"Biology & life sciences"
+],
+"university-of-florida": [
+"Engineering",
+"Business & marketing",
+"Biology & life sciences",
+"Social sciences"
+],
+"university-of-georgia": [
+"Business & marketing",
+"Biology & life sciences",
+"Communication & journalism",
+"Psychology"
+],
+"university-of-hartford": [
+"Health professions",
+"Visual & performing arts",
+"Business & marketing",
+"Liberal arts & humanities"
+],
+"university-of-hawaii-at-manoa": [
+"Business & marketing",
+"Biology & life sciences",
+"Psychology",
+"Social sciences"
+],
+"university-of-houston": [
+"Business & marketing",
+"Computer & information science",
+"Psychology",
+"Engineering"
+],
+"university-of-idaho": [
+"Business & marketing",
+"Engineering",
+"Social sciences",
+"Agriculture"
+],
+"university-of-illinois-urbana-champaign": [
+"Engineering",
+"Computer & information science",
+"Business & marketing",
+"Social sciences"
+],
+"university-of-iowa": [
+"Business & marketing",
+"Parks, recreation & fitness",
+"Interdisciplinary studies",
+"Health professions"
+],
+"university-of-kansas": [
+"Business & marketing",
+"Health professions",
+"Engineering",
+"Psychology"
+],
+"university-of-kentucky": [
+"Business & marketing",
+"Health professions",
+"Engineering",
+"Communication & journalism"
+],
+"university-of-louisville": [
+"Business & marketing",
+"Health professions",
+"Education",
+"Engineering"
+],
+"university-of-maine": [
+"Business & marketing",
+"Engineering",
+"Education",
+"Biology & life sciences"
+],
+"university-of-maryland": [
+"Computer & information science",
+"Business & marketing",
+"Social sciences",
+"Engineering"
+],
+"university-of-massachusetts-amherst": [
+"Business & marketing",
+"Biology & life sciences",
+"Social sciences",
+"Interdisciplinary studies"
+],
+"university-of-miami": [
+"Business & marketing",
+"Health professions",
+"Biology & life sciences",
+"Social sciences"
+],
+"university-of-michigan": [
+"Computer & information science",
+"Engineering",
+"Social sciences",
+"Biology & life sciences"
+],
+"university-of-minnesota": [
+"Biology & life sciences",
+"Business & marketing",
+"Computer & information science",
+"Engineering"
+],
+"university-of-mississippi": [
+"Business & marketing",
+"Health professions",
+"Communication & journalism",
+"Biology & life sciences"
+],
+"university-of-missouri": [
+"Business & marketing",
+"Area, ethnic & gender studies",
+"Health professions",
+"Computer & information science"
+],
+"university-of-montana": [
+"Business & marketing",
+"Social sciences",
+"Natural resources & conservation",
+"Health professions"
+],
+"university-of-nebraska-lincoln": [
+"Business & marketing",
+"Engineering",
+"Family & consumer sciences",
+"Agriculture"
+],
+"university-of-nevada-las-vegas": [
+"Business & marketing",
+"Education",
+"Psychology",
+"Health professions"
+],
+"university-of-nevada-reno": [
+"Business & marketing",
+"Health professions",
+"Biology & life sciences",
+"Engineering"
+],
+"university-of-north-carolina-at-chapel-hill": [
+"Biology & life sciences",
+"Social sciences",
+"Business & marketing",
+"Computer & information science"
+],
+"university-of-north-dakota": [
+"Transportation",
+"Health professions",
+"Business & marketing",
+"Engineering"
+],
+"university-of-notre-dame": [
+"Business & marketing",
+"Engineering",
+"Social sciences",
+"Biology & life sciences"
+],
+"university-of-oregon": [
+"Business & marketing",
+"Social sciences",
+"Communication & journalism",
+"Biology & life sciences"
+],
+"university-of-pennsylvania": [
+"Interdisciplinary studies",
+"Social sciences",
+"Biology & life sciences",
+"Health professions"
+],
+"university-of-pittsburgh": [
+"Health professions",
+"Interdisciplinary studies",
+"Engineering",
+"Biology & life sciences"
+],
+"university-of-rhode-island": [
+"Business & marketing",
+"Health professions",
+"Communication & journalism",
+"Biology & life sciences"
+],
+"university-of-south-dakota": [
+"Health professions",
+"Business & marketing",
+"Education",
+"Biology & life sciences"
+],
+"university-of-south-florida": [
+"Business & marketing",
+"Health professions",
+"Biology & life sciences",
+"Social sciences"
+],
+"university-of-southern-california": [
+"Business & marketing",
+"Social sciences",
+"Visual & performing arts",
+"Communication & journalism"
+],
+"university-of-st-thomas": [
+"Business & marketing",
+"Engineering",
+"Biology & life sciences",
+"Social sciences"
+],
+"university-of-texas-at-austin": [
+"Interdisciplinary studies",
+"Engineering",
+"Biology & life sciences",
+"Business & marketing"
+],
+"university-of-texas-at-dallas": [
+"Computer & information science",
+"Business & marketing",
+"Engineering",
+"Biology & life sciences"
+],
+"university-of-texas-at-san-antonio": [
+"Business & marketing",
+"Computer & information science",
+"Psychology",
+"Biology & life sciences"
+],
+"university-of-utah": [
+"Business & marketing",
+"Social sciences",
+"Computer & information science",
+"Biology & life sciences"
+],
+"university-of-vermont": [
+"Natural resources & conservation",
+"Biology & life sciences",
+"Business & marketing",
+"Social sciences"
+],
+"university-of-washington": [
+"Computer & information science",
+"Biology & life sciences",
+"Engineering",
+"Social sciences"
+],
+"university-of-wisconsin-madison": [
+"Business & marketing",
+"Social sciences",
+"Biology & life sciences",
+"Interdisciplinary studies"
+],
+"university-of-wisconsin-milwaukee": [
+"Business & marketing",
+"Health professions",
+"Computer & information science",
+"Visual & performing arts"
+],
+"university-of-wyoming": [
+"Business & marketing",
+"Health professions",
+"Education",
+"Psychology"
+],
+"utah-state-university": [
+"Liberal arts & humanities",
+"Business & marketing",
+"Health professions",
+"Social sciences"
+],
+"vanderbilt-university": [
+"Social sciences",
+"Interdisciplinary studies",
+"Engineering",
+"Computer & information science"
+],
+"villanova-university": [
+"Business & marketing",
+"Engineering",
+"Social sciences",
+"Health professions"
+],
+"virginia-commonwealth-university": [
+"Visual & performing arts",
+"Business & marketing",
+"Psychology",
+"Computer & information science"
+],
+"virginia-tech": [
+"Business & marketing",
+"Engineering",
+"Social sciences",
+"Biology & life sciences"
+],
+"wake-forest-university": [
+"Business & marketing",
+"Social sciences",
+"Communication & journalism",
+"Psychology"
+],
+"washington-state-university": [
+"Business & marketing",
+"Social sciences",
+"Biology & life sciences",
+"Engineering"
+],
+"washington-university-in-st-louis": [
+"Engineering",
+"Biology & life sciences",
+"Social sciences",
+"Interdisciplinary studies"
+],
+"wayne-state-university": [
+"Business & marketing",
+"Health professions",
+"Psychology",
+"Computer & information science"
+],
+"weber-state-university": [
+"Health professions",
+"Liberal arts & humanities",
+"Computer & information science",
+"Business & marketing"
+],
+"wellesley-college": [
+"Social sciences",
+"Computer & information science",
+"Biology & life sciences",
+"Physical sciences"
+],
+"west-virginia-university": [
+"Business & marketing",
+"Health professions",
+"Engineering",
+"Biology & life sciences"
+],
+"western-michigan-university": [
+"Business & marketing",
+"Engineering",
+"Health professions",
+"Visual & performing arts"
+],
+"xavier-university": [
+"Business & marketing",
+"Health professions",
+"Parks, recreation & fitness",
+"Psychology"
+],
+"yale-university": [
+"Social sciences",
+"Biology & life sciences",
+"Interdisciplinary studies",
+"Computer & information science"
+]
+}
