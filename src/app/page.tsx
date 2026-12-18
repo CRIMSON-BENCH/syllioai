@@ -104,13 +104,13 @@ export default function HomePage() {
           <div className="flex gap-3 justify-center flex-wrap">
             <Link
               href="https://app.syllioai.com/auth"
-              className="bg-violet-brand text-white px-6 py-3 rounded-full font-semibold hover:bg-violet-dark transition-colors"
+              className="bg-violet-brand text-white px-6 py-3 rounded-full font-semibold hover:bg-violet-dark transition-colors tap-feedback"
             >
               Get started — it&apos;s free
             </Link>
             <Link
               href="/pricing"
-              className="border border-slate-700 text-slate-300 px-6 py-3 rounded-full font-semibold hover:border-slate-500 transition-colors"
+              className="border border-slate-700 text-slate-300 px-6 py-3 rounded-full font-semibold hover:border-slate-500 transition-colors tap-feedback"
             >
               See pricing
             </Link>
@@ -343,13 +343,13 @@ export default function HomePage() {
           <div className="flex gap-3 justify-center flex-wrap">
             <Link
               href="https://app.syllioai.com/auth"
-              className="bg-violet-brand text-white px-6 py-3 rounded-full font-semibold hover:bg-violet-dark transition-colors"
+              className="bg-violet-brand text-white px-6 py-3 rounded-full font-semibold hover:bg-violet-dark transition-colors tap-feedback"
             >
               Create your free account
             </Link>
             <Link
               href="/pricing"
-              className="border border-slate-700 text-slate-300 px-6 py-3 rounded-full font-semibold hover:border-slate-500 transition-colors"
+              className="border border-slate-700 text-slate-300 px-6 py-3 rounded-full font-semibold hover:border-slate-500 transition-colors tap-feedback"
             >
               Compare plans
             </Link>

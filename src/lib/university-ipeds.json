@@ -1,0 +1,1500 @@
+{
+"arkansas-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Arkansas State University",
+"size": "10,000\u201320,000 students",
+"unitid": 106458
+},
+"auburn-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Auburn University",
+"size": "20,000+ students",
+"unitid": 100858
+},
+"ball-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Ball State University",
+"size": "10,000\u201320,000 students",
+"unitid": 150136
+},
+"baylor-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Baylor University",
+"size": "20,000+ students",
+"unitid": 223232
+},
+"belmont-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Belmont University",
+"size": "5,000\u201310,000 students",
+"unitid": 219709
+},
+"binghamton-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Binghamton University",
+"size": "10,000\u201320,000 students",
+"unitid": 196079
+},
+"boise-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Boise State University",
+"size": "20,000+ students",
+"unitid": 142115
+},
+"boston-college": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Boston College",
+"size": "10,000\u201320,000 students",
+"unitid": 164924
+},
+"boston-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Boston University",
+"size": "20,000+ students",
+"unitid": 164988
+},
+"bowdoin-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Bowdoin College",
+"size": "1,000\u20135,000 students",
+"unitid": 161004
+},
+"brigham-young-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Brigham Young University",
+"size": "20,000+ students",
+"unitid": 230038
+},
+"brown-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Brown University",
+"size": "10,000\u201320,000 students",
+"unitid": 217156
+},
+"butler-university": {
+"carnegie": "master's university",
+"control": "private",
+"matched": "Butler University",
+"size": "5,000\u201310,000 students",
+"unitid": 150163
+},
+"cal-poly-pomona": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "California State Polytechnic University-Pomona",
+"size": "20,000+ students",
+"unitid": 110529
+},
+"cal-poly-san-luis-obispo": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "California Polytechnic State University-San Luis Obispo",
+"size": "20,000+ students",
+"unitid": 110422
+},
+"california-state-university-fullerton": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "California State University-Fullerton",
+"size": "20,000+ students",
+"unitid": 110565
+},
+"california-state-university-long-beach": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "California State University-Long Beach",
+"size": "20,000+ students",
+"unitid": 110583
+},
+"carleton-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Carleton College",
+"size": "1,000\u20135,000 students",
+"unitid": 173258
+},
+"carnegie-mellon-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Carnegie Mellon University",
+"size": "10,000\u201320,000 students",
+"unitid": 211440
+},
+"case-western-reserve-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Case Western Reserve University",
+"size": "10,000\u201320,000 students",
+"unitid": 201645
+},
+"chicago-state-university": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "Chicago State University",
+"size": "1,000\u20135,000 students",
+"unitid": 144005
+},
+"city-college-of-new-york": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "CUNY City College",
+"size": "10,000\u201320,000 students",
+"unitid": 190567
+},
+"clemson-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Clemson University",
+"size": "20,000+ students",
+"unitid": 217882
+},
+"colby-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Colby College",
+"size": "1,000\u20135,000 students",
+"unitid": 161086
+},
+"columbia-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Columbia University in the City of New York",
+"size": "20,000+ students",
+"unitid": 190150
+},
+"columbus-state-community-college": {
+"control": "public",
+"matched": "Columbus State Community College",
+"size": "20,000+ students",
+"unitid": 202222
+},
+"community-college-of-philadelphia": {
+"control": "public",
+"matched": "Community College of Philadelphia",
+"size": "10,000\u201320,000 students",
+"unitid": 215239
+},
+"cornell-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Cornell University",
+"size": "20,000+ students",
+"unitid": 190415
+},
+"creighton-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Creighton University",
+"size": "5,000\u201310,000 students",
+"unitid": 181002
+},
+"cuyahoga-community-college": {
+"control": "public",
+"matched": "Cuyahoga Community College District",
+"size": "10,000\u201320,000 students",
+"unitid": 202356
+},
+"dartmouth-college": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Dartmouth College",
+"size": "5,000\u201310,000 students",
+"unitid": 182670
+},
+"davidson-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Davidson College",
+"size": "1,000\u20135,000 students",
+"unitid": 198385
+},
+"de-anza-college": {
+"control": "public",
+"matched": "De Anza College",
+"size": "10,000\u201320,000 students",
+"unitid": 113333
+},
+"delaware-state-university": {
+"carnegie": "master's university",
+"control": "public",
+"hbcu": true,
+"matched": "Delaware State University",
+"size": "5,000\u201310,000 students",
+"unitid": 130934
+},
+"depaul-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "DePaul University",
+"size": "20,000+ students",
+"unitid": 144740
+},
+"drake-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Drake University",
+"size": "1,000\u20135,000 students",
+"unitid": 153269
+},
+"drexel-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Drexel University",
+"size": "20,000+ students",
+"unitid": 212054
+},
+"duke-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Duke University",
+"size": "10,000\u201320,000 students",
+"unitid": 198419
+},
+"elon-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Elon University",
+"size": "5,000\u201310,000 students",
+"unitid": 198516
+},
+"fairfield-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Fairfield University",
+"size": "5,000\u201310,000 students",
+"unitid": 129242
+},
+"florida-atlantic-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Florida Atlantic University",
+"size": "20,000+ students",
+"unitid": 133669
+},
+"florida-international-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Florida International University",
+"size": "20,000+ students",
+"unitid": 133951
+},
+"florida-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Florida State University",
+"size": "20,000+ students",
+"unitid": 134097
+},
+"fordham-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Fordham University",
+"size": "10,000\u201320,000 students",
+"unitid": 191241
+},
+"furman-university": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Furman University",
+"size": "1,000\u20135,000 students",
+"unitid": 218070
+},
+"george-mason-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "George Mason University",
+"size": "20,000+ students",
+"unitid": 232186
+},
+"georgia-institute-of-technology": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Georgia Institute of Technology-Main Campus",
+"size": "20,000+ students",
+"unitid": 139755
+},
+"georgia-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Georgia State University",
+"size": "20,000+ students",
+"unitid": 139940
+},
+"gonzaga-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Gonzaga University",
+"size": "5,000\u201310,000 students",
+"unitid": 235316
+},
+"hampton-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"hbcu": true,
+"matched": "Hampton University",
+"size": "1,000\u20135,000 students",
+"unitid": 232265
+},
+"harvard-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Harvard University",
+"size": "20,000+ students",
+"unitid": 166027
+},
+"haverford-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Haverford College",
+"size": "1,000\u20135,000 students",
+"unitid": 212911
+},
+"hofstra-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Hofstra University",
+"size": "10,000\u201320,000 students",
+"unitid": 191649
+},
+"houston-community-college": {
+"control": "public",
+"matched": "Houston Community College",
+"size": "20,000+ students",
+"unitid": 225423
+},
+"howard-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"hbcu": true,
+"matched": "Howard University",
+"size": "10,000\u201320,000 students",
+"unitid": 131520
+},
+"illinois-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Illinois State University",
+"size": "20,000+ students",
+"unitid": 145813
+},
+"indiana-university-bloomington": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Indiana University-Bloomington",
+"size": "20,000+ students",
+"unitid": 151351
+},
+"iowa-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Iowa State University",
+"size": "20,000+ students",
+"unitid": 153603
+},
+"jackson-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"hbcu": true,
+"matched": "Jackson State University",
+"size": "5,000\u201310,000 students",
+"unitid": 175856
+},
+"johns-hopkins-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Johns Hopkins University",
+"size": "20,000+ students",
+"unitid": 162928
+},
+"kansas-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Kansas State University",
+"size": "10,000\u201320,000 students",
+"unitid": 155399
+},
+"lehigh-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Lehigh University",
+"size": "5,000\u201310,000 students",
+"unitid": 213543
+},
+"lone-star-college": {
+"control": "public",
+"matched": "Lone Star College System",
+"size": "20,000+ students",
+"unitid": 227182
+},
+"los-angeles-city-college": {
+"control": "public",
+"matched": "Los Angeles City College",
+"size": "10,000\u201320,000 students",
+"unitid": 117788
+},
+"louisiana-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Louisiana State University and Agricultural & Mechanical College",
+"size": "20,000+ students",
+"unitid": 159391
+},
+"loyola-university-chicago": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Loyola University Chicago",
+"size": "10,000\u201320,000 students",
+"unitid": 146719
+},
+"loyola-university-new-orleans": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Loyola University New Orleans",
+"size": "1,000\u20135,000 students",
+"unitid": 159656
+},
+"macalester-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Macalester College",
+"size": "1,000\u20135,000 students",
+"unitid": 173902
+},
+"marquette-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Marquette University",
+"size": "10,000\u201320,000 students",
+"unitid": 239105
+},
+"marshall-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Marshall University",
+"size": "10,000\u201320,000 students",
+"unitid": 237525
+},
+"massachusetts-institute-of-technology": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Massachusetts Institute of Technology",
+"size": "10,000\u201320,000 students",
+"unitid": 166683
+},
+"miami-dade-college": {
+"control": "public",
+"matched": "Miami Dade College",
+"size": "20,000+ students",
+"unitid": 135717
+},
+"miami-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Miami University-Oxford",
+"size": "10,000\u201320,000 students",
+"unitid": 204024
+},
+"michigan-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Michigan State University",
+"size": "20,000+ students",
+"unitid": 171100
+},
+"middlebury-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Middlebury College",
+"size": "1,000\u20135,000 students",
+"unitid": 230959
+},
+"mississippi-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Mississippi State University",
+"size": "20,000+ students",
+"unitid": 176080
+},
+"montana-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Montana State University",
+"size": "10,000\u201320,000 students",
+"unitid": 180461
+},
+"montclair-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Montclair State University",
+"size": "20,000+ students",
+"unitid": 185590
+},
+"morehead-state-university": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "Morehead State University",
+"size": "5,000\u201310,000 students",
+"unitid": 157386
+},
+"morehouse-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"hbcu": true,
+"matched": "Morehouse College",
+"size": "1,000\u20135,000 students",
+"unitid": 140553
+},
+"morgan-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"hbcu": true,
+"matched": "Morgan State University",
+"size": "5,000\u201310,000 students",
+"unitid": 163453
+},
+"new-jersey-institute-of-technology": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "New Jersey Institute of Technology",
+"size": "10,000\u201320,000 students",
+"unitid": 185828
+},
+"new-york-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "New York University",
+"size": "20,000+ students",
+"unitid": 193900
+},
+"north-carolina-at-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"hbcu": true,
+"matched": "North Carolina A & T State University",
+"size": "10,000\u201320,000 students",
+"unitid": 199102
+},
+"north-carolina-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "North Carolina State University at Raleigh",
+"size": "20,000+ students",
+"unitid": 199193
+},
+"north-dakota-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "North Dakota State University-Main Campus",
+"size": "10,000\u201320,000 students",
+"unitid": 200332
+},
+"northeastern-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Northeastern University",
+"size": "20,000+ students",
+"unitid": 167358
+},
+"northern-arizona-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Northern Arizona University",
+"size": "20,000+ students",
+"unitid": 105330
+},
+"northern-virginia-community-college": {
+"control": "public",
+"matched": "Northern Virginia Community College",
+"size": "20,000+ students",
+"unitid": 232946
+},
+"northwestern-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Northwestern University",
+"size": "20,000+ students",
+"unitid": 147767
+},
+"oakland-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Oakland University",
+"size": "10,000\u201320,000 students",
+"unitid": 171571
+},
+"ohio-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Ohio State University-Main Campus",
+"size": "20,000+ students",
+"unitid": 204796
+},
+"oral-roberts-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Oral Roberts University",
+"size": "5,000\u201310,000 students",
+"unitid": 207582
+},
+"oregon-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Oregon State University",
+"size": "20,000+ students",
+"unitid": 209542
+},
+"pasadena-city-college": {
+"control": "public",
+"matched": "Pasadena City College",
+"size": "20,000+ students",
+"unitid": 121044
+},
+"penn-state-university": {
+"control": "public",
+"matched": "Pennsylvania State University-Main Campus",
+"size": "20,000+ students",
+"unitid": 214777
+},
+"plymouth-state-university": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "Plymouth State University",
+"size": "1,000\u20135,000 students",
+"unitid": 183080
+},
+"portland-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Portland State University",
+"size": "20,000+ students",
+"unitid": 209807
+},
+"prairie-view-am-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"hbcu": true,
+"matched": "Prairie View A & M University",
+"size": "5,000\u201310,000 students",
+"unitid": 227526
+},
+"princeton-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Princeton University",
+"size": "5,000\u201310,000 students",
+"unitid": 186131
+},
+"providence-college": {
+"carnegie": "master's university",
+"control": "private",
+"matched": "Providence College",
+"size": "1,000\u20135,000 students",
+"unitid": 217402
+},
+"purdue-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Purdue University-Main Campus",
+"size": "20,000+ students",
+"unitid": 243780
+},
+"reed-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Reed College",
+"size": "1,000\u20135,000 students",
+"unitid": 209922
+},
+"rensselaer-polytechnic-institute": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Rensselaer Polytechnic Institute",
+"size": "5,000\u201310,000 students",
+"unitid": 194824
+},
+"rhode-island-school-of-design": {
+"carnegie": "master's university",
+"control": "private",
+"matched": "Rhode Island School of Design",
+"size": "1,000\u20135,000 students",
+"unitid": 217493
+},
+"rhodes-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Rhodes College",
+"size": "1,000\u20135,000 students",
+"unitid": 221351
+},
+"rice-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Rice University",
+"size": "5,000\u201310,000 students",
+"unitid": 227757
+},
+"rollins-college": {
+"carnegie": "master's university",
+"control": "private",
+"matched": "Rollins College",
+"size": "1,000\u20135,000 students",
+"unitid": 136950
+},
+"rutgers-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Rutgers University-New Brunswick",
+"size": "20,000+ students",
+"unitid": 186380
+},
+"saint-louis-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Saint Louis University",
+"size": "10,000\u201320,000 students",
+"unitid": 179159
+},
+"san-diego-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "San Diego State University",
+"size": "20,000+ students",
+"unitid": 122409
+},
+"san-francisco-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "San Francisco State University",
+"size": "20,000+ students",
+"unitid": 122597
+},
+"santa-monica-college": {
+"control": "public",
+"matched": "Santa Monica College",
+"size": "20,000+ students",
+"unitid": 122977
+},
+"savannah-college-of-art-and-design": {
+"carnegie": "master's university",
+"control": "private",
+"matched": "Savannah College of Art and Design",
+"size": "10,000\u201320,000 students",
+"unitid": 140951
+},
+"seattle-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Seattle University",
+"size": "5,000\u201310,000 students",
+"unitid": 236595
+},
+"seton-hall-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Seton Hall University",
+"size": "5,000\u201310,000 students",
+"unitid": 186584
+},
+"south-dakota-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "South Dakota State University",
+"size": "10,000\u201320,000 students",
+"unitid": 219356
+},
+"southern-methodist-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Southern Methodist University",
+"size": "10,000\u201320,000 students",
+"unitid": 228246
+},
+"southern-university-and-am-college": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"hbcu": true,
+"matched": "Southern University and A & M College",
+"size": "5,000\u201310,000 students",
+"unitid": 160621
+},
+"spelman-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"hbcu": true,
+"matched": "Spelman College",
+"size": "1,000\u20135,000 students",
+"unitid": 141060
+},
+"stanford-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Stanford University",
+"size": "10,000\u201320,000 students",
+"unitid": 243744
+},
+"stony-brook-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Stony Brook University",
+"size": "20,000+ students",
+"unitid": 196097
+},
+"suny-buffalo": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University at Buffalo",
+"size": "20,000+ students",
+"unitid": 196088
+},
+"swarthmore-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Swarthmore College",
+"size": "1,000\u20135,000 students",
+"unitid": 216287
+},
+"syracuse-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Syracuse University",
+"size": "20,000+ students",
+"unitid": 196413
+},
+"temple-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Temple University",
+"size": "20,000+ students",
+"unitid": 216339
+},
+"tennessee-state-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"hbcu": true,
+"matched": "Tennessee State University",
+"size": "5,000\u201310,000 students",
+"unitid": 221838
+},
+"texas-am-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Texas A & M University-College Station",
+"size": "20,000+ students",
+"unitid": 228723
+},
+"texas-christian-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Texas Christian University",
+"size": "10,000\u201320,000 students",
+"unitid": 228875
+},
+"texas-tech-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Texas Tech University",
+"size": "20,000+ students",
+"unitid": 229115
+},
+"the-citadel": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "Citadel Military College of South Carolina",
+"size": "1,000\u20135,000 students",
+"unitid": 217864
+},
+"towson-university": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "Towson University",
+"size": "10,000\u201320,000 students",
+"unitid": 164076
+},
+"truman-state-university": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "Truman State University",
+"size": "1,000\u20135,000 students",
+"unitid": 178615
+},
+"tufts-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Tufts University",
+"size": "10,000\u201320,000 students",
+"unitid": 168148
+},
+"tulane-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Tulane University of Louisiana",
+"size": "10,000\u201320,000 students",
+"unitid": 160755
+},
+"tuskegee-university": {
+"carnegie": "master's university",
+"control": "private",
+"hbcu": true,
+"matched": "Tuskegee University",
+"size": "1,000\u20135,000 students",
+"unitid": 102377
+},
+"uc-berkeley": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of California-Berkeley",
+"size": "20,000+ students",
+"unitid": 110635
+},
+"uc-davis": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of California-Davis",
+"size": "20,000+ students",
+"unitid": 110644
+},
+"uc-irvine": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of California-Irvine",
+"size": "20,000+ students",
+"unitid": 110653
+},
+"uc-san-diego": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of California-San Diego",
+"size": "20,000+ students",
+"unitid": 110680
+},
+"uc-santa-barbara": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of California-Santa Barbara",
+"size": "20,000+ students",
+"unitid": 110705
+},
+"ucla": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of California-Los Angeles",
+"size": "20,000+ students",
+"unitid": 110662
+},
+"university-of-alabama": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "The University of Alabama",
+"size": "20,000+ students",
+"unitid": 100751
+},
+"university-of-alabama-at-birmingham": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Alabama at Birmingham",
+"size": "20,000+ students",
+"unitid": 100663
+},
+"university-of-alaska-anchorage": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "University of Alaska Anchorage",
+"size": "10,000\u201320,000 students",
+"unitid": 102553
+},
+"university-of-alaska-fairbanks": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "University of Alaska Fairbanks",
+"size": "5,000\u201310,000 students",
+"unitid": 102614
+},
+"university-of-arizona": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Arizona",
+"size": "20,000+ students",
+"unitid": 104179
+},
+"university-of-arkansas": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Arkansas",
+"size": "20,000+ students",
+"unitid": 106397
+},
+"university-of-central-florida": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Central Florida",
+"size": "20,000+ students",
+"unitid": 132903
+},
+"university-of-chicago": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "University of Chicago",
+"size": "10,000\u201320,000 students",
+"unitid": 144050
+},
+"university-of-cincinnati": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Cincinnati-Main Campus",
+"size": "20,000+ students",
+"unitid": 201885
+},
+"university-of-colorado-boulder": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Colorado Boulder",
+"size": "20,000+ students",
+"unitid": 126614
+},
+"university-of-colorado-denver": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Colorado Denver/Anschutz Medical Campus",
+"size": "20,000+ students",
+"unitid": 126562
+},
+"university-of-connecticut": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Connecticut",
+"size": "20,000+ students",
+"unitid": 129020
+},
+"university-of-delaware": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Delaware",
+"size": "20,000+ students",
+"unitid": 130943
+},
+"university-of-denver": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "University of Denver",
+"size": "10,000\u201320,000 students",
+"unitid": 127060
+},
+"university-of-florida": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Florida",
+"size": "20,000+ students",
+"unitid": 134130
+},
+"university-of-georgia": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Georgia",
+"size": "20,000+ students",
+"unitid": 139959
+},
+"university-of-hartford": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "University of Hartford",
+"size": "5,000\u201310,000 students",
+"unitid": 129525
+},
+"university-of-hawaii-at-manoa": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Hawaii at Manoa",
+"size": "10,000\u201320,000 students",
+"unitid": 141574
+},
+"university-of-houston": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Houston",
+"size": "20,000+ students",
+"unitid": 225511
+},
+"university-of-idaho": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "University of Idaho",
+"size": "10,000\u201320,000 students",
+"unitid": 142285
+},
+"university-of-illinois-urbana-champaign": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Illinois Urbana-Champaign",
+"size": "20,000+ students",
+"unitid": 145637
+},
+"university-of-iowa": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Iowa",
+"size": "20,000+ students",
+"unitid": 153658
+},
+"university-of-kansas": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Kansas",
+"size": "20,000+ students",
+"unitid": 155317
+},
+"university-of-kentucky": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Kentucky",
+"size": "20,000+ students",
+"unitid": 157085
+},
+"university-of-louisville": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Louisville",
+"size": "20,000+ students",
+"unitid": 157289
+},
+"university-of-maine": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Maine",
+"size": "10,000\u201320,000 students",
+"unitid": 161253
+},
+"university-of-maryland": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Maryland-College Park",
+"size": "20,000+ students",
+"unitid": 163286
+},
+"university-of-massachusetts-amherst": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Massachusetts-Amherst",
+"size": "20,000+ students",
+"unitid": 166629
+},
+"university-of-miami": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "University of Miami",
+"size": "10,000\u201320,000 students",
+"unitid": 135726
+},
+"university-of-michigan": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Michigan-Ann Arbor",
+"size": "20,000+ students",
+"unitid": 170976
+},
+"university-of-minnesota": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Minnesota-Twin Cities",
+"size": "20,000+ students",
+"unitid": 174066
+},
+"university-of-mississippi": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Mississippi",
+"size": "20,000+ students",
+"unitid": 176017
+},
+"university-of-missouri": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Missouri-Columbia",
+"size": "20,000+ students",
+"unitid": 178396
+},
+"university-of-montana": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "The University of Montana",
+"size": "5,000\u201310,000 students",
+"unitid": 180489
+},
+"university-of-nebraska-lincoln": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Nebraska-Lincoln",
+"size": "20,000+ students",
+"unitid": 181464
+},
+"university-of-nevada-las-vegas": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Nevada-Las Vegas",
+"size": "20,000+ students",
+"unitid": 182281
+},
+"university-of-nevada-reno": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Nevada-Reno",
+"size": "20,000+ students",
+"unitid": 182290
+},
+"university-of-north-carolina-at-chapel-hill": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of North Carolina at Chapel Hill",
+"size": "20,000+ students",
+"unitid": 199120
+},
+"university-of-north-dakota": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "University of North Dakota",
+"size": "10,000\u201320,000 students",
+"unitid": 200280
+},
+"university-of-notre-dame": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "University of Notre Dame",
+"size": "10,000\u201320,000 students",
+"unitid": 152080
+},
+"university-of-oregon": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Oregon",
+"size": "20,000+ students",
+"unitid": 209551
+},
+"university-of-pennsylvania": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "University of Pennsylvania",
+"size": "20,000+ students",
+"unitid": 215062
+},
+"university-of-pittsburgh": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Pittsburgh-Pittsburgh Campus",
+"size": "20,000+ students",
+"unitid": 215293
+},
+"university-of-rhode-island": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "University of Rhode Island",
+"size": "10,000\u201320,000 students",
+"unitid": 217484
+},
+"university-of-south-dakota": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "University of South Dakota",
+"size": "5,000\u201310,000 students",
+"unitid": 219471
+},
+"university-of-south-florida": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of South Florida",
+"size": "20,000+ students",
+"unitid": 137351
+},
+"university-of-southern-california": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "University of Southern California",
+"size": "20,000+ students",
+"unitid": 123961
+},
+"university-of-st-thomas": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "University of St Thomas",
+"size": "5,000\u201310,000 students",
+"unitid": 174914
+},
+"university-of-texas-at-austin": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "The University of Texas at Austin",
+"size": "20,000+ students",
+"unitid": 228778
+},
+"university-of-texas-at-dallas": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "The University of Texas at Dallas",
+"size": "20,000+ students",
+"unitid": 228787
+},
+"university-of-texas-at-san-antonio": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "The University of Texas at San Antonio",
+"size": "20,000+ students",
+"unitid": 229027
+},
+"university-of-utah": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Utah",
+"size": "20,000+ students",
+"unitid": 230764
+},
+"university-of-vermont": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "University of Vermont",
+"size": "10,000\u201320,000 students",
+"unitid": 231174
+},
+"university-of-washington": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Washington-Seattle Campus",
+"size": "20,000+ students",
+"unitid": 236948
+},
+"university-of-wisconsin-madison": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Wisconsin-Madison",
+"size": "20,000+ students",
+"unitid": 240444
+},
+"university-of-wisconsin-milwaukee": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "University of Wisconsin-Milwaukee",
+"size": "20,000+ students",
+"unitid": 240453
+},
+"university-of-wyoming": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "University of Wyoming",
+"size": "10,000\u201320,000 students",
+"unitid": 240727
+},
+"utah-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Utah State University",
+"size": "20,000+ students",
+"unitid": 230728
+},
+"vanderbilt-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Vanderbilt University",
+"size": "10,000\u201320,000 students",
+"unitid": 221999
+},
+"villanova-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Villanova University",
+"size": "10,000\u201320,000 students",
+"unitid": 216597
+},
+"virginia-commonwealth-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Virginia Commonwealth University",
+"size": "20,000+ students",
+"unitid": 234030
+},
+"virginia-tech": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Virginia Polytechnic Institute and State University",
+"size": "20,000+ students",
+"unitid": 233921
+},
+"wake-forest-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "private",
+"matched": "Wake Forest University",
+"size": "5,000\u201310,000 students",
+"unitid": 199847
+},
+"washington-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Washington State University",
+"size": "20,000+ students",
+"unitid": 236939
+},
+"washington-university-in-st-louis": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Washington University in St Louis",
+"size": "10,000\u201320,000 students",
+"unitid": 179867
+},
+"wayne-state-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "Wayne State University",
+"size": "20,000+ students",
+"unitid": 172644
+},
+"weber-state-university": {
+"carnegie": "master's university",
+"control": "public",
+"matched": "Weber State University",
+"size": "20,000+ students",
+"unitid": 230782
+},
+"wellesley-college": {
+"carnegie": "baccalaureate college",
+"control": "private",
+"matched": "Wellesley College",
+"size": "1,000\u20135,000 students",
+"unitid": 168218
+},
+"west-virginia-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "public",
+"matched": "West Virginia University",
+"size": "20,000+ students",
+"unitid": 238032
+},
+"western-michigan-university": {
+"carnegie": "R2 doctoral university (high research activity)",
+"control": "public",
+"matched": "Western Michigan University",
+"size": "10,000\u201320,000 students",
+"unitid": 172699
+},
+"xavier-university": {
+"carnegie": "doctoral/professional university",
+"control": "private",
+"matched": "Xavier University",
+"size": "5,000\u201310,000 students",
+"unitid": 206622
+},
+"yale-university": {
+"carnegie": "R1 doctoral university (very high research activity)",
+"control": "private",
+"matched": "Yale University",
+"size": "10,000\u201320,000 students",
+"unitid": 130794
+}
+}

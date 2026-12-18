@@ -44,9 +44,58 @@
   }
 }
 
+html {
+  scroll-behavior: smooth;
+  /* Respect the iOS/Android notch + home indicator on fixed/sticky chrome */
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  /* Native-app feel on touch devices */
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+/* Tap feedback — the "haptic" press response on buttons and cards */
+.tap-feedback {
+  transition: transform 0.12s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.12s ease,
+    background-color 0.15s ease, border-color 0.15s ease;
+  touch-action: manipulation;
+}
+.tap-feedback:active {
+  transform: scale(0.97);
+}
+
+/* Safe-area helpers for sticky/fixed chrome on notched phones */
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Soft native-style page transitions where the browser supports it (progressive enhancement) */
+@view-transition {
+  navigation: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .tap-feedback {
+    transition: none;
+  }
+  .tap-feedback:active {
+    transform: none;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
 }

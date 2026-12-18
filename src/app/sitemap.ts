@@ -1,9 +1,9 @@
 import { MetadataRoute } from "next";
-import { getAllUniversitySlugs, universities } from "@/lib/universities";
-import { getAllSubjectSlugs, subjects } from "@/lib/subjects";
+import { getAllUniversitySlugs } from "@/lib/universities";
+import { getAllSubjectSlugs } from "@/lib/subjects";
 import { getAllStateSlugs } from "@/lib/states";
-import { getAllDistrictSlugs, districts } from "@/lib/districts";
-import { getAllCountySlugs, counties } from "@/lib/counties";
+import { getAllDistrictSlugs } from "@/lib/districts";
+import { getAllCountySlugs } from "@/lib/counties";
 import { getAllSchoolSlugs } from "@/lib/k12schools";
 import { getAllPostSlugs } from "@/lib/blog";
 import { getAllTermSlugs } from "@/lib/glossary";
@@ -11,25 +11,25 @@ import { getAllCompetitorSlugs } from "@/lib/competitors";
 import { lmsIntegrations } from "@/lib/lms";
 import { useCases } from "@/lib/use-cases";
 import { features } from "@/lib/features";
-import { getAllCountrySlugs, countries } from "@/lib/countries";
-import { getAllCitySlugs, cities } from "@/lib/cities";
+import { getAllCountrySlugs } from "@/lib/countries";
+import { getAllCitySlugs } from "@/lib/cities";
 import { getAllInternationalSchoolSlugs } from "@/lib/international-schools";
 
 const BASE = "https://www.syllioai.com";
 
-const GRADES = [
-  "kindergarten","1st-grade","2nd-grade","3rd-grade","4th-grade","5th-grade",
-  "6th-grade","7th-grade","8th-grade","9th-grade","10th-grade","11th-grade",
-  "12th-grade","college","graduate",
-];
+// This sitemap lists ONLY indexable pages (SEO-CONTENT-PLAYBOOK §5, §8).
+// Deliberately excluded because they are noindex: every ×subject doorway
+// cross-product (universities/districts/counties/cities/countries),
+// lesson-plans grade×subject, and un-profiled universities.
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
-  // Static pages
+  // Static hubs + singular marketing pages
   const staticPages: MetadataRoute.Sitemap = [
     { url: BASE, lastModified: now, changeFrequency: "weekly", priority: 1.0 },
     { url: `${BASE}/pricing`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE}/features`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/templates`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/blog`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE}/glossary`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
@@ -41,113 +41,75 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/tutors`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
   ];
 
-  // Universities (index)
+  // Universities — all indexed; each page carries real IPEDS facts + Syllio guidance.
   const universityPages: MetadataRoute.Sitemap = getAllUniversitySlugs().map(({ slug }) => ({
     url: `${BASE}/universities/${slug}`,
-    lastModified: now, changeFrequency: "monthly" as const, priority: 0.7,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
   }));
 
-  // Universities × Subjects (cross-product)
-  const universitySubjectPages: MetadataRoute.Sitemap = universities.flatMap((uni) =>
-    subjects.map((subject) => ({
-      url: `${BASE}/universities/${uni.slug}/${subject.slug}`,
-      lastModified: now, changeFrequency: "monthly" as const, priority: 0.6,
-    }))
-  );
-
-  // Subjects / syllabus templates
+  // Subjects / syllabus templates (one real subject each)
   const subjectPages: MetadataRoute.Sitemap = getAllSubjectSlugs().map(({ slug }) => ({
     url: `${BASE}/templates/${slug}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.7,
   }));
 
-  // States
+  // States (singular place pages)
   const statePages: MetadataRoute.Sitemap = getAllStateSlugs().map(({ state }) => ({
     url: `${BASE}/states/${state}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.6,
   }));
 
-  // Districts (index)
+  // Districts (index/singular only — ×subject children are noindex)
   const districtPages: MetadataRoute.Sitemap = getAllDistrictSlugs().map(({ slug }) => ({
     url: `${BASE}/districts/${slug}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.6,
   }));
 
-  // Districts × Subjects
-  const districtSubjectPages: MetadataRoute.Sitemap = districts.flatMap((d) =>
-    subjects.map((s) => ({
-      url: `${BASE}/districts/${d.slug}/${s.slug}`,
-      lastModified: now, changeFrequency: "monthly" as const, priority: 0.5,
-    }))
-  );
-
-  // Counties (index)
+  // Counties (index/singular only)
   const countyPages: MetadataRoute.Sitemap = getAllCountySlugs().map(({ slug }) => ({
     url: `${BASE}/counties/${slug}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.6,
   }));
 
-  // Counties × Subjects
-  const countySubjectPages: MetadataRoute.Sitemap = counties.flatMap((c) =>
-    subjects.map((s) => ({
-      url: `${BASE}/counties/${c.slug}/${s.slug}`,
-      lastModified: now, changeFrequency: "monthly" as const, priority: 0.5,
-    }))
-  );
-
-  // US K-12 schools
+  // US K-12 schools (singular)
   const schoolPages: MetadataRoute.Sitemap = getAllSchoolSlugs().map(({ slug }) => ({
     url: `${BASE}/schools/${slug}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.6,
   }));
 
-  // International schools
+  // International schools (singular)
   const intlSchoolPages: MetadataRoute.Sitemap = getAllInternationalSchoolSlugs().map(({ slug }) => ({
     url: `${BASE}/intl-schools/${slug}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.6,
   }));
 
-  // Countries (index)
+  // Countries (index/singular only)
   const countryPages: MetadataRoute.Sitemap = getAllCountrySlugs().map(({ country }) => ({
     url: `${BASE}/countries/${country}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.7,
   }));
 
-  // Countries × Subjects
-  const countrySubjectPages: MetadataRoute.Sitemap = countries.flatMap((c) =>
-    subjects.map((s) => ({
-      url: `${BASE}/countries/${c.slug}/${s.slug}`,
-      lastModified: now, changeFrequency: "monthly" as const, priority: 0.6,
-    }))
-  );
-
-  // Cities (index)
+  // Cities (index/singular only)
   const cityPages: MetadataRoute.Sitemap = getAllCitySlugs().map(({ city }) => ({
     url: `${BASE}/cities/${city}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.7,
   }));
 
-  // Cities × Subjects
-  const citySubjectPages: MetadataRoute.Sitemap = cities.flatMap((c) =>
-    subjects.map((s) => ({
-      url: `${BASE}/cities/${c.slug}/${s.slug}`,
-      lastModified: now, changeFrequency: "monthly" as const, priority: 0.6,
-    }))
-  );
-
-  // Blog posts
+  // Blog posts (real points of view)
   const blogPages: MetadataRoute.Sitemap = getAllPostSlugs().map(({ slug }) => ({
     url: `${BASE}/blog/${slug}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.7,
   }));
 
-  // Glossary terms
+  // Glossary terms (real definitions)
   const glossaryPages: MetadataRoute.Sitemap = getAllTermSlugs().map(({ term }) => ({
     url: `${BASE}/glossary/${term}`,
     lastModified: now, changeFrequency: "yearly" as const, priority: 0.5,
   }));
 
-  // Competitors
+  // Competitor comparisons
   const comparePages: MetadataRoute.Sitemap = getAllCompetitorSlugs().map(({ competitor }) => ({
     url: `${BASE}/compare/${competitor}`,
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.8,
@@ -171,37 +133,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now, changeFrequency: "monthly" as const, priority: 0.8,
   }));
 
-  // Lesson plans (grade × subject)
-  const allSubjectSlugs = getAllSubjectSlugs();
-  const lessonPlanPages: MetadataRoute.Sitemap = GRADES.flatMap((grade) =>
-    allSubjectSlugs.map(({ slug: subject }) => ({
-      url: `${BASE}/lesson-plans/${grade}/${subject}`,
-      lastModified: now, changeFrequency: "monthly" as const, priority: 0.6,
-    }))
-  );
-
   return [
     ...staticPages,
     ...universityPages,
-    ...universitySubjectPages,
     ...subjectPages,
     ...statePages,
     ...districtPages,
-    ...districtSubjectPages,
     ...countyPages,
-    ...countySubjectPages,
     ...schoolPages,
     ...intlSchoolPages,
     ...countryPages,
-    ...countrySubjectPages,
     ...cityPages,
-    ...citySubjectPages,
     ...blogPages,
     ...glossaryPages,
     ...comparePages,
     ...lmsPages,
     ...useCasePages,
     ...featurePages,
-    ...lessonPlanPages,
   ];
 }

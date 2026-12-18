@@ -4,18 +4,14 @@ import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
-import { districts, getDistrictBySlug, getDistrictsByState } from "@/lib/districts";
-import { subjects, topSubjects, getSubjectBySlug } from "@/lib/subjects";
+import { getDistrictBySlug, getDistrictsByState } from "@/lib/districts";
+import { subjects, getSubjectBySlug } from "@/lib/subjects";
 import MonetizationStrip from "@/components/MonetizationStrip";
 
+// Doorway cross-product (SEO-CONTENT-PLAYBOOK §5): noindexed (noun-swap permutation set, per owner direction) + rendered on demand (keeps the static build small).
+export const dynamicParams = true;
 export function generateStaticParams() {
-  const params: { slug: string; subject: string }[] = [];
-  for (const district of districts) {
-    for (const subject of topSubjects) {
-      params.push({ slug: district.slug, subject: subject.slug });
-    }
-  }
-  return params;
+  return [];
 }
 
 export async function generateMetadata({
@@ -30,6 +26,7 @@ export async function generateMetadata({
   return {
     title: `Syllio for ${district.name} ${subject.name} Students & Teachers`,
     description: `${district.name} ${subject.name} — scan syllabi, build lesson plans, sync deadlines. Free for students. Teacher plans from $5.99/mo.`,
+    robots: { index: false, follow: true },
   };
 }
 

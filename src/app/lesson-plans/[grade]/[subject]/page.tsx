@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
-import { getSubjectBySlug, subjects } from "@/lib/subjects";
+import { getSubjectBySlug } from "@/lib/subjects";
 import MonetizationStrip from "@/components/MonetizationStrip";
 
 const GRADES = [
@@ -25,19 +25,10 @@ const GRADES = [
   { slug: "graduate", label: "Graduate School", short: "Grad", level: "college" },
 ];
 
+// Doorway cross-product (SEO-CONTENT-PLAYBOOK §5): noindexed (noun-swap permutation set, per owner direction) + rendered on demand (keeps the static build small).
+export const dynamicParams = true;
 export function generateStaticParams() {
-  const params: { grade: string; subject: string }[] = [];
-  for (const grade of GRADES) {
-    const gradeSubjects = subjects.filter((s) =>
-      grade.level === "college"
-        ? s.levels.includes("college") || s.levels.includes("both")
-        : s.levels.includes("high-school") || s.levels.includes("both")
-    );
-    for (const subject of gradeSubjects) {
-      params.push({ grade: grade.slug, subject: subject.slug });
-    }
-  }
-  return params;
+  return [];
 }
 
 export async function generateMetadata({
@@ -52,6 +43,7 @@ export async function generateMetadata({
   return {
     title: `${grade.label} ${subject.name} Lesson Plan — AI Generator | Syllio`,
     description: `Generate a complete ${grade.label} ${subject.name} lesson plan with Syllio AI. Customize for your pacing, export to your LMS, and share with students in one click.`,
+    robots: { index: false, follow: true },
   };
 }
 

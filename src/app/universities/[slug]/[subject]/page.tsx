@@ -4,17 +4,14 @@ import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
-import { universities, getUniversityBySlug, getUniversitiesByState } from "@/lib/universities";
-import { subjects, topSubjects, getSubjectBySlug } from "@/lib/subjects";
+import { getUniversityBySlug, getUniversitiesByState } from "@/lib/universities";
+import { subjects, getSubjectBySlug } from "@/lib/subjects";
 
+// Doorway cross-product (SEO-CONTENT-PLAYBOOK §5): noindexed (noun-swap permutation set, per owner direction) + rendered on demand (keeps the static build small).
+// Reachable via internal links; kept out of the size-capped sitemap.
+export const dynamicParams = true;
 export function generateStaticParams() {
-  const params: { slug: string; subject: string }[] = [];
-  for (const uni of universities) {
-    for (const subject of topSubjects) {
-      params.push({ slug: uni.slug, subject: subject.slug });
-    }
-  }
-  return params;
+  return [];
 }
 
 export async function generateMetadata({
@@ -29,6 +26,7 @@ export async function generateMetadata({
   return {
     title: `Syllio for ${uni.name} ${subject.name} Students`,
     description: `Scan your ${uni.name} ${subject.name} syllabus in 30 seconds. Every exam, assignment, and deadline goes straight to your calendar — free for ${uni.name} students.`,
+    robots: { index: false, follow: true },
   };
 }
 
