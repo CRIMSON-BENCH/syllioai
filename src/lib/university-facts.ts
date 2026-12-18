@@ -8,6 +8,7 @@
 // Any field we don't have is simply absent — never guessed.
 
 import ipedsData from "./university-ipeds.json";
+import programsData from "./university-programs.json";
 import {
   getUniversityProfile,
   sizeLabel,
@@ -27,6 +28,7 @@ interface IpedsRecord {
 }
 
 const ipeds = ipedsData as Record<string, IpedsRecord>;
+const programs = programsData as Record<string, string[]>;
 
 export interface UniversityFacts {
   control?: Control;
@@ -34,6 +36,8 @@ export interface UniversityFacts {
   students?: string;
   carnegie?: string;
   hbcu?: boolean;
+  /** most-awarded fields of study (College Scorecard), most common first */
+  programs?: string[];
   termSystem?: TermSystem;
   founded?: number;
   nickname?: string;
@@ -54,6 +58,7 @@ export function getUniversityFacts(slug: string): UniversityFacts {
     students,
     carnegie: d?.carnegie,
     hbcu: d?.hbcu,
+    programs: programs[slug],
     termSystem: p?.termSystem,
     founded: p?.founded,
     nickname: p?.nickname,
@@ -62,7 +67,8 @@ export function getUniversityFacts(slug: string): UniversityFacts {
   };
   facts.rich = Boolean(
     facts.control || facts.students || facts.carnegie || facts.termSystem ||
-      facts.founded || facts.nickname || facts.hbcu,
+      facts.founded || facts.nickname || facts.hbcu ||
+      (facts.programs && facts.programs.length),
   );
   return facts;
 }

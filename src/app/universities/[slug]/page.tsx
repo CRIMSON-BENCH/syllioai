@@ -126,6 +126,12 @@ export default async function UniversityPage({
       ]
     : [];
 
+  const programsText = facts.programs && facts.programs.length
+    ? facts.programs.length === 1
+      ? facts.programs[0]
+      : facts.programs.slice(0, -1).join(", ") + " and " + facts.programs[facts.programs.length - 1]
+    : "";
+
   const factsFaq = [
     ...(facts.control
       ? [
@@ -135,6 +141,18 @@ export default async function UniversityPage({
             acceptedAnswer: {
               "@type": "Answer",
               text: `${university.name} is a ${facts.control} institution${facts.carnegie ? ` — ${facts.carnegie}` : ""}${facts.students ? `, with ${facts.students}` : ""}. Syllio works the same for every student there, free.`,
+            },
+          },
+        ]
+      : []),
+    ...(programsText
+      ? [
+          {
+            "@type": "Question",
+            name: `What are the most popular majors at ${university.name}?`,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: `By share of degrees awarded, the most popular fields at ${university.name} are ${programsText} (U.S. Department of Education College Scorecard). Syllio scans the syllabus for any of them and tracks every deadline.`,
             },
           },
         ]
@@ -358,6 +376,28 @@ export default async function UniversityPage({
           <h2 className="text-2xl font-extrabold tracking-tight mb-6 text-balance">
             What {university.name} students keep on one timeline
           </h2>
+          {facts.programs && facts.programs.length > 0 && (
+            <div className="mb-8">
+              <h3 className="font-bold mb-3 text-sm uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                Most popular fields of study at {university.name}
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {facts.programs.map((p) => (
+                  <span
+                    key={p}
+                    className="text-sm font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full px-3 py-1.5"
+                  >
+                    {p}
+                  </span>
+                ))}
+              </div>
+              <p className="text-xs text-slate-400 mt-3 leading-relaxed">
+                Most-awarded fields by share of degrees, from the U.S. Department of Education
+                College Scorecard. Whichever you study, Syllio scans the syllabus and tracks every
+                deadline.
+              </p>
+            </div>
+          )}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div>
               <h3 className="font-bold mb-3 text-sm uppercase tracking-wide text-slate-500 dark:text-slate-400">
@@ -517,6 +557,14 @@ export default async function UniversityPage({
                     {
                       q: `Is ${university.name} public or private?`,
                       a: `${university.name} is a ${facts.control} institution${facts.carnegie ? ` — ${facts.carnegie}` : ""}${facts.students ? `, with ${facts.students}` : ""}. Syllio is free for every student, whichever it is.`,
+                    },
+                  ]
+                : []),
+              ...(programsText
+                ? [
+                    {
+                      q: `What are the most popular majors at ${university.name}?`,
+                      a: `By share of degrees awarded, the most popular fields at ${university.name} are ${programsText} (U.S. Dept. of Education College Scorecard). Syllio tracks deadlines for any of them.`,
                     },
                   ]
                 : []),
